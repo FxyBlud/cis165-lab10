@@ -116,23 +116,23 @@ below zero.
 
 **array_min_max.cpp**
 - Random range used: 18 to 180
-- Actual array printed: [copy it from your run]
-- My manual check: smallest is [ ], largest is [ ] because [one line]
-- Program reported: [copy output]
-- Match? [Yes/No]
+- Actual array printed: 59 53 154 88 95
+- My manual check: smallest is 53, largest is 154.
+- Program reported: Biggest: 154, Smallest: 53.
+- Match? Yes
 
 **count_less.cpp**
 - Random range used: 100 to 1000
 - Actual array printed: 768 403 135 897 645 331 766 157 894 834
-- Target I entered: [560]
-- My manual check: values below the target are [403, 135, 331 and 157], so the count is [4]
-- Program reported: [4]
-- Match? [Yes]
+- Target I entered: 560
+- My manual check: values below the target are 403, 135, 331 and 157, so the count is 4
+- Program reported: 4
+- Match? Yes
 
 ## Restored before final commit
 
 - array_min_max.cpp: Removed the fixed test array and restored the rand() fill loop.
-- count_less.cpp: [same]
+- count_less.cpp: Removed the fixed test array and restored the rand() fill loop.
 - Recompiled and reran both final files: Yes
 
 ## Explanation
