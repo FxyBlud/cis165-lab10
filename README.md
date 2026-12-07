@@ -123,21 +123,17 @@ below zero.
 
 **count_less.cpp**
 - Random range used: 100 to 1000
-- Actual array printed: [copy it from your run]
-- Target I entered: [ ]
-- My manual check: values below the target are [list them], so the count is [ ]
-- Program reported: [copy output]
-- Match? [Yes/No]
-
-## Corrections
-
-[If any test failed, say what you changed and the rerun result. Otherwise: "No corrections needed during testing."]
+- Actual array printed: 768 403 135 897 645 331 766 157 894 834
+- Target I entered: [560]
+- My manual check: values below the target are [403, 135, 331 and 157], so the count is [4]
+- Program reported: [4]
+- Match? [Yes]
 
 ## Restored before final commit
 
-- array_min_max.cpp: [removed the fixed test array and un-commented the rand() fill loop]
+- array_min_max.cpp: Removed the fixed test array and restored the rand() fill loop.
 - count_less.cpp: [same]
-- Recompiled and reran both final files: [Yes]
+- Recompiled and reran both final files: Yes
 
 ## Explanation
 
